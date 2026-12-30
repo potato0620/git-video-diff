@@ -1,0 +1,34 @@
+{
+  "name": "git-video-diff",
+  "version": "0.1.0",
+  "description": "Zero-dependency local browser side-by-side Git video diff viewer with live auto-refresh (MP4, WebM, MOV, MKV)",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/potato0620/git-video-diff.git"
+  },
+  "homepage": "https://github.com/potato0620/git-video-diff#readme",
+  "bin": {
+    "git-video-diff": "./bin/git-video-diff.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "git",
+    "diff",
+    "difftool",
+    "video",
+    "mp4",
+    "webm",
+    "cli",
+    "media"
+  ]
+}
